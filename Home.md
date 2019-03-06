@@ -1,0 +1,2 @@
+# Text Vectors
+Text Vectorization allows for the mathematical treatment of textual information.  Words, phrases, sentences, and paragraphs can be organized as points in high-dimensional space such that closeness in space implies closeness of meaning.  HPCC Systems' new TextVectors module supports vectorization for words, phrases, or sentences in a parallelized, high-performance, and user-friendly package.
